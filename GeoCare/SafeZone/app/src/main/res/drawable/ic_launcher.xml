@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder launcher icon: a location pin inside a dashed safe-zone ring. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#1F3A4D"
+        android:pathData="M24,0a24,24 0,1 1,0 48a24,24 0,1 1,0 -48z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,10c-5,0 -9,4 -9,9c0,6.5 9,17 9,17s9,-10.5 9,-17c0,-5 -4,-9 -9,-9zM24,22.5a3.5,3.5 0,1 1,0 -7a3.5,3.5 0,1 1,0 7z" />
+</vector>
